@@ -36,12 +36,17 @@ Mam blisko 2 lata komercyjnego doświadczenia w prowadzeniu projektów full-stac
 
 ---
 
-### 🔗 Connect with me / Kontakt
+### 🛠️ Tech Stack
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 
-- 🌐 **Website:** [xsuri.cclabs.pl](https://xsuri.cclabs.pl/)
-- 💼 **LinkedIn:** [linkedin.com/in/xsuri](https://www.linkedin.com/in/xsuri/)
-- 📧 **E-mail:** [huberttomaszkucharzak@gmail.com](mailto:huberttomaszkucharzak@gmail.com)
-
-**Cybersec Profiles:**
-- 🚩 **TryHackMe:** [tryhackme.com/p/suri](https://tryhackme.com/p/suri)
-- 📦 **HackTheBox:** [app.hackthebox.com/users/211536](https://app.hackthebox.com/users/211536)
+### 🔗 Connect
+[![Website](https://img.shields.io/badge/Website-xsuri.cclabs.pl-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xsuri.cclabs.pl/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xsuri/)
+[![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/211536)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/suri)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:huberttomaszkucharzak@gmail.com)
