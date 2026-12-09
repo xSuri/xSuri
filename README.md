@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=750&lines=root%40xsuri%3A~%23+Full-Stack+Tech+Lead+%7C+Offensive+Security;Building+modern+architectures+to+learn+how+to+break+them." alt="Typing SVG" />
+</div>
+
 ### 🇬🇧 English
 
 Hi, I'm **Hubert** (`xSuri`) - a **Full-Stack Engineer & Tech Lead (Offensive Security & AI)** actively transitioning full-time into **Red Teaming** and **Penetration Testing**.
@@ -43,6 +47,7 @@ Moją drogę w IT napędza wieloletnia pasja do technologii i zgłębiania dzia�
 ### 🛠️ Tech Stack
 
 **Development & Infra**
+
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
@@ -55,12 +60,33 @@ Moją drogę w IT napędza wieloletnia pasja do technologii i zgłębiania dzia�
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 **Offensive Security**
+
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 
+---
+
+### 📊 Activity & Stats
+
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=xSuri&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xSuri&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://tryhackme.com/p/suri">
+    <img src="https://tryhackme-badges.s3.amazonaws.com/suri.png" alt="TryHackMe" />
+  </a>
+</div>
+
+---
+
 ### 🔗 Connect
+
 [![Website](https://img.shields.io/badge/Website-xsuri.cclabs.pl-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xsuri.cclabs.pl/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xsuri/)
 [![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/211536)
