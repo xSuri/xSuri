@@ -2,7 +2,7 @@
 
 Hi, I'm **Hubert** (`xSuri`) - a **Full-Stack Engineer & Tech Lead (Offensive Security & AI)** actively transitioning full-time into **Red Teaming** and **Penetration Testing**.
 
-With nearly 2 years of commercial experience leading full-stack development (**Next.js**, **React**, **Python**) and AI integrations, I approach security with a builder's perspective. Understanding how modern web architectures and AI systems are engineered under the hood makes me far more effective at finding ways to break them.
+Driven by a lifelong passion for technology and understanding how systems work under the hood since early youth, I bring nearly 2 years of commercial experience leading full-stack development (**Next.js**, **React**, **PostgreSQL**, **Python**) and AI integrations. Approaching security with a builder's perspective—knowing how modern web architectures, databases, and AI systems are engineered—makes me far more effective at finding ways to break them.
 
 #### 🛡️ Offensive Security & Focus Areas
 - **Red Teaming & Pentesting:** Vulnerability research, web application security, and offensive tooling.
@@ -10,8 +10,10 @@ With nearly 2 years of commercial experience leading full-stack development (**N
 - **AI & Security:** Exploring the intersection of AI-driven applications and offensive security.
 
 #### 🛠️ Tech Stack & Background
-- **Languages:** JavaScript / TypeScript, Python, C++
-- **Web & Backend:** Node.js, React
+- **Languages:** TypeScript / JavaScript, Python, SQL, C++
+- **Web & Backend:** Next.js, React, Node.js, Tailwind CSS, Prisma, REST APIs
+- **Databases & Infra:** PostgreSQL, Docker, Linux
+- **Offensive & Security Tools:** Burp Suite, Nmap, Metasploit, Gobuster / ffuf, SQLMap, Wireshark
 - **Role & Leadership:** System architecture, technical product strategy, and end-to-end project delivery.
 - **Languages spoken:** Polish (native), English (working proficiency), German (basic).
 
@@ -21,7 +23,7 @@ With nearly 2 years of commercial experience leading full-stack development (**N
 
 Cześć, jestem **Hubert** (`xSuri`) - pracuję jako **Full-Stack Engineer & Tech Lead (Offensive Security & AI)** i aktywnie rozwijam się w kierunku pełnoetatowej roli w **Red Teamie** oraz **testach penetracyjnych**.
 
-Mam blisko 2 lata komercyjnego doświadczenia w prowadzeniu projektów full-stack (**Next.js**, **React**, **Python**) oraz wdrażaniu rozwiązań opartych o AI. Doskonała znajomość architektury systemów od strony developerskiej pozwala mi skuteczniej identyfikować luki i patrzeć na aplikacje oczami atakującego.
+Moją drogę w IT napędza wieloletnia pasja do technologii i zgłębiania działania systemów od podszewki, którą rozwijam od najmłodszych lat. Łączę ją z blisko 2-letnim komercyjnym doświadczeniem w prowadzeniu projektów full-stack (**Next.js**, **React**, **PostgreSQL**, **Python**) oraz wdrażaniu rozwiązań opartych o AI. Doskonała znajomość architektury systemów oraz baz danych od strony developerskiej pozwala mi skuteczniej identyfikować luki i patrzeć na aplikacje oczami atakującego.
 
 #### 🛡️ Cyberbezpieczeństwo i obszary zainteresowań
 - **Red Teaming & Pentesting:** Analiza podatności, bezpieczeństwo aplikacji webowych oraz tworzenie narzędzi ofensywnych.
@@ -29,20 +31,34 @@ Mam blisko 2 lata komercyjnego doświadczenia w prowadzeniu projektów full-stac
 - **AI & Security:** Bezpieczeństwo systemów AI oraz wykorzystanie sztucznej inteligencji w działaniach ofensywnych.
 
 #### 🛠️ Stack technologiczny i doświadczenie
-- **Języki:** JavaScript / TypeScript, Python, C++
-- **Web & Backend:** Node.js, React
+- **Języki:** TypeScript / JavaScript, Python, SQL, C++
+- **Web & Backend:** Next.js, React, Node.js, Tailwind CSS, Prisma, REST API
+- **Bazy danych i infrastruktura:** PostgreSQL, Docker, Linux
+- **Narzędzia ofensywne i security:** Burp Suite, Nmap, Metasploit, Gobuster / ffuf, SQLMap, Wireshark
 - **Rola i liderstwo:** Projektowanie architektury, strategia techniczna produktu oraz dowożenie projektów end-to-end.
 - **Języki obce:** Polski (ojczysty), Angielski (komunikatywny), Niemiecki (podstawowy).
 
 ---
 
 ### 🛠️ Tech Stack
+
+**Development & Infra**
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**Offensive Security**
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 
 ### 🔗 Connect
 [![Website](https://img.shields.io/badge/Website-xsuri.cclabs.pl-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xsuri.cclabs.pl/)
