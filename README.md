@@ -71,15 +71,8 @@ Moją drogę w IT napędza wieloletnia pasja do technologii i zgłębiania dzia�
 ### 📊 Activity & Stats
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=xSuri&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xSuri&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<br/>
-
-<div align="center">
   <a href="https://tryhackme.com/p/suri">
-    <img src="https://tryhackme-badges.s3.amazonaws.com/suri.png" alt="TryHackMe" />
+    <img src="https://cdn-images.tryhackme.com/public-profile/suri/badge-dark-fabb0ad1cdcf.png" alt="suri's TryHackMe badge." width="400" />
   </a>
 </div>
 
