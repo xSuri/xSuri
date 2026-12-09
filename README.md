@@ -72,6 +72,10 @@ Moją drogę w IT napędza wieloletnia pasja do technologii i zgłębiania dzia�
 
 <div align="center">
   <a href="https://tryhackme.com/p/suri">
+    <img src="https://tryhackme-badges.s3.amazonaws.com/suri.png" alt="TryHackMe" />
+  </a>
+  <br /><br />
+  <a href="https://tryhackme.com/p/suri">
     <img src="https://cdn-images.tryhackme.com/public-profile/suri/badge-dark-fabb0ad1cdcf.png" alt="suri's TryHackMe badge." width="400" />
   </a>
 </div>
