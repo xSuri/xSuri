@@ -15,7 +15,7 @@ Driven by a lifelong passion for technology and understanding how systems work u
 - **Databases & Infra:** PostgreSQL, Docker, Linux
 - **Offensive & Security Tools:** Burp Suite, Nmap, Metasploit, Gobuster / ffuf, SQLMap, Wireshark
 - **Role & Leadership:** System architecture, technical product strategy, and end-to-end project delivery.
-- **Languages spoken:** Polish (native), English (working proficiency), German (basic).
+- **Languages spoken:** Polish (native), English (working proficiency - B2), German (basic).
 
 ---
 
@@ -36,7 +36,7 @@ Moją drogę w IT napędza wieloletnia pasja do technologii i zgłębiania dzia�
 - **Bazy danych i infrastruktura:** PostgreSQL, Docker, Linux
 - **Narzędzia ofensywne i security:** Burp Suite, Nmap, Metasploit, Gobuster / ffuf, SQLMap, Wireshark
 - **Rola i liderstwo:** Projektowanie architektury, strategia techniczna produktu oraz dowożenie projektów end-to-end.
-- **Języki obce:** Polski (ojczysty), Angielski (komunikatywny), Niemiecki (podstawowy).
+- **Języki obce:** Polski (ojczysty), Angielski (komunikatywny - B2), Niemiecki (podstawowy).
 
 ---
 
