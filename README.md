@@ -2,7 +2,7 @@
 
 Hi, I'm **Hubert** (`xSuri`) - a **Full-Stack Engineer & Tech Lead (Offensive Security & AI)** actively transitioning full-time into **Red Teaming** and **Penetration Testing**.
 
-Driven by a lifelong passion for technology and understanding how systems work under the hood since early youth, I bring nearly 2 years of commercial experience leading full-stack development (**Next.js**, **React**, **PostgreSQL**, **Python**) and AI integrations. Approaching security with a builder's perspective—knowing how modern web architectures, databases, and AI systems are engineered—makes me far more effective at finding ways to break them.
+Driven by a lifelong passion for technology and understanding how systems work under the hood since early youth, I bring nearly 2 years of commercial experience leading full-stack development (**Next.js**, **React**, **PostgreSQL**, **Python**) and AI integrations. Approaching security with a builder's perspective-knowing how modern web architectures, databases, and AI systems are engineered-makes me far more effective at finding ways to break them.
 
 #### 🛡️ Offensive Security & Focus Areas
 - **Red Teaming & Pentesting:** Vulnerability research, web application security, and offensive tooling.
