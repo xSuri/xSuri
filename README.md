@@ -66,6 +66,12 @@ Moją drogę w IT napędza wieloletnia pasja do technologii i zgłębiania dzia�
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 
+### ☕ Support My Work
+
+If my open-source tools, full-stack templates, or security write-ups saved you time or helped you learn something new, consider sponsoring my work on GitHub:
+
+[![Sponsor xSuri](https://img.shields.io/badge/Sponsor-%40xSuri-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/xSuri)
+
 ---
 
 ### 📊 Activity & Stats
